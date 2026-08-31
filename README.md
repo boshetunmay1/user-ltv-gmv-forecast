@@ -243,7 +243,6 @@ eda.ipynb                  разведочный анализ, графики
 feature_engineering.py     построение sliding-window выборки и признаков
 train_model.py             CatBoost / LightGBM на агрегатах
 train_seq_model.py         GRU по дневной последовательности
-blend_predictions.py       смешивание предсказаний в лог-пространстве
 ```
 
 ## Запуск
@@ -254,7 +253,6 @@ pip install -r requirements.txt
 python feature_engineering.py   # создаёт train_shard_*.parquet и test_features.parquet
 python train_model.py           # градиентный бустинг
 python train_seq_model.py       # секвенс-модель (требуется GPU)
-python blend_predictions.py     # смешивание
 ```
 
 Путь к исходным данным задаётся переменной `DATA_PATH` в начале скриптов. Ожидается
